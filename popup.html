@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Clip</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="bar">
+      <div class="wordmark" aria-label="QR Clip">
+        <span class="glyph" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <i></i><i></i><i></i>
+          <i></i><i></i><i></i>
+        </span>
+        <span class="name">QR&nbsp;Clip</span>
+      </div>
+      <span class="offline" title="Everything runs on your device. No internet needed.">offline</span>
+    </header>
+
+    <section class="input">
+      <textarea
+        id="text"
+        rows="3"
+        maxlength="2000"
+        placeholder="Type or paste any text…"
+        autofocus
+      ></textarea>
+      <div class="meta">
+        <span id="count" class="count">0 / 2000</span>
+        <button id="clear" class="ghost" type="button">Clear</button>
+      </div>
+    </section>
+
+    <section class="stage" id="stage" data-state="empty">
+      <div class="frame">
+        <canvas id="canvas" width="240" height="240" aria-label="QR code"></canvas>
+        <span class="scanline" aria-hidden="true"></span>
+        <p class="hint-empty">Your QR code appears here<br />as you type.</p>
+        <p class="hint-error" role="alert">That text is a bit long for one QR code. Try shorter text.</p>
+      </div>
+      <p id="echo" class="echo"></p>
+    </section>
+
+    <section class="actions">
+      <button id="save" class="primary" type="button" disabled>Save QR image</button>
+      <button id="copy" class="secondary" type="button" disabled>Copy text</button>
+    </section>
+
+    <footer class="note">
+      Scan with your phone camera, then tap copy — the text is ready on your phone.
+    </footer>
+  </main>
+
+  <script src="lib/qrcode.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
