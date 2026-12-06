@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="icons/icon128.png" width="96" alt="QR Clip logo">
   <h1>QR Clip — Text to Scan</h1>
   <p><strong>Type. Scan. Copy. Go.</strong></p>
   <p>Move text from your computer to your phone — without accounts, cloud services, or an internet connection.</p>
@@ -7,9 +8,6 @@
   <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/QR_generation-offline-green" alt="Offline QR generation">
 </div>
-
-> **Publication status:** Source upload is in progress. Do not install from this repository until all bundled files are present.
-> وضعیت انتشار: بارگذاری سورس کامل نشده است؛ تا تکمیل فایل‌ها از این مخزن نصب نکنید.
 
 <a id="english"></a>
 ## English
@@ -30,7 +28,7 @@ Ever needed to send a link, a quick note, an address, or a code snippet from you
 - **Clean interface:** character counter, clear button, text preview and helpful empty/error states.
 - **Up to 2,000 input units:** the text field limits input to 2,000 UTF-16 code units; actual QR capacity depends on encoding and error correction.
 
-### Installation (developer mode, after source upload is complete)
+### Installation (developer mode)
 
 1. Download this repository via **Code → Download ZIP** and extract it, or clone it.
 2. In Chrome, open `chrome://extensions/`. For Microsoft Edge, use `edge://extensions/`.
@@ -64,7 +62,6 @@ HTML, CSS, vanilla JavaScript, Canvas API, Clipboard API, Chrome Manifest V3, an
 | `popup.js` | QR generation, PNG export and clipboard interaction |
 | `lib/qrcode.min.js` | Bundled QR generator (MIT notice retained) |
 | `icons/` | Extension icons |
-| `docs/preview.png` | Rendered popup screenshot |
 
 ### Support the project
 
@@ -96,7 +93,7 @@ The bundled QR Code Generator identifies its license as MIT; its original copyri
 <li><strong>ورودی تا ۲۰۰۰ واحد UTF-16:</strong> ظرفیت واقعی QR به نوع متن و سطح تصحیح خطا بستگی دارد؛ برای متن‌های بلند فارسی ممکن است کاهش طول لازم باشد.</li>
 </ul>
 
-<h3>آموزش نصب پس از تکمیل بارگذاری</h3>
+<h3>آموزش نصب</h3>
 <ol>
 <li>از منوی Code گزینه Download ZIP را انتخاب و فایل را استخراج کنید.</li>
 <li>در Chrome به نشانی <code>chrome://extensions/</code> یا در Edge به <code>edge://extensions/</code> بروید.</li>

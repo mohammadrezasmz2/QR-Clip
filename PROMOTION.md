@@ -74,4 +74,4 @@ Your text. Your devices. One scan.
 
 متن تو، دستگاه‌های تو، فقط یک اسکن.
 
-> Publish these drafts only after the full source upload is complete. These posts have not been published on social media.
+> These posts are drafts and have not been published on social media.
