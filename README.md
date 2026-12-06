@@ -3,7 +3,7 @@
   <h1>QR Clip — Text to Scan</h1>
   <p><strong>Type. Scan. Copy. Go.</strong></p>
   <p>Move text from your computer to your phone — without accounts, cloud services, or an internet connection.</p>
-  <p><a href="#english">English</a> · <a href="#persian">فارسی</a></p>
+  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip"><strong>Download ZIP / دانلود</strong></a> · <a href="#english">English</a> · <a href="#persian">فارسی</a></p>
   <img src="https://img.shields.io/badge/version-1.0.0-ff4d2e" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/QR_generation-offline-green" alt="Offline QR generation">
@@ -32,7 +32,7 @@ Ever needed to send a link, a quick note, an address, or a code snippet from you
 
 ### Installation (developer mode)
 
-1. Download this repository via **Code → Download ZIP** and extract it, or clone it.
+1. [Download the ZIP archive](https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip) (or use **Code → Download ZIP**) and extract it, or clone the repository.
 2. In Chrome, open `chrome://extensions/`. For Microsoft Edge, use `edge://extensions/`.
 3. Enable **Developer mode** and select **Load unpacked**.
 4. Select the extracted folder containing `manifest.json`.
@@ -121,3 +121,10 @@ The bundled QR Code Generator identifies its license as MIT; its original copyri
 <h3>مجوز</h3>
 <p>اعلامیه مجوز MIT کتابخانه تولید QR حفظ شده است. برای سایر بخش‌های پروژه، مجوز مستقلی از سوی صاحب اثر ارائه نشده است.</p>
 </div>
+
+## Related projects
+
+- [pomodoro-hover-timer](https://github.com/mohammadrezasmz2/pomodoro-hover-timer) — Local Windows focus timer, notes and habit tracker.
+- [MultiVideoPro](https://github.com/mohammadrezasmz2/MultiVideoPro) — Android multi-video player.
+
+[Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
