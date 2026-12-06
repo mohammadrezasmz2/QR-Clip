@@ -7,6 +7,8 @@
   <img src="https://img.shields.io/badge/version-1.0.0-ff4d2e" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/QR_generation-offline-green" alt="Offline QR generation">
+  <br><br>
+  <img src="docs/preview.png" width="340" alt="Actual QR Clip popup generating a QR code">
 </div>
 
 <a id="english"></a>
@@ -62,6 +64,7 @@ HTML, CSS, vanilla JavaScript, Canvas API, Clipboard API, Chrome Manifest V3, an
 | `popup.js` | QR generation, PNG export and clipboard interaction |
 | `lib/qrcode.min.js` | Bundled QR generator (MIT notice retained) |
 | `icons/` | Extension icons |
+| `docs/preview.png` | Optimized screenshot of the rendered popup |
 
 ### Support the project
 
