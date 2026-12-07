@@ -1,14 +1,15 @@
 <div align="center">
   <img src="icons/icon128.png" width="96" alt="QR Clip logo">
-  <h1>QR Clip — Text to Scan</h1>
+  <h1>QR Clip — Offline Text-to-QR Browser Extension</h1>
   <p><strong>Type. Scan. Copy. Go.</strong></p>
   <p>Move text from your computer to your phone — without accounts, cloud services, or an internet connection.</p>
+  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Browser%20Extension%20ZIP-2ea44f?style=for-the-badge" alt="Download QR Clip browser extension ZIP"></a></p>
   <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip"><strong>Download ZIP / دانلود</strong></a> · <a href="#english">English</a> · <a href="#persian">فارسی</a></p>
   <img src="https://img.shields.io/badge/version-1.0.0-ff4d2e" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/QR_generation-offline-green" alt="Offline QR generation">
   <br><br>
-  <img src="docs/preview.png" width="340" alt="Actual QR Clip popup generating a QR code">
+  <img src="docs/preview.png" width="340" alt="QR Clip offline text-to-QR code generator for Chrome and Edge">
 </div>
 
 <a id="english"></a>
