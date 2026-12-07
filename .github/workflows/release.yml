@@ -1,0 +1,63 @@
+name: Publish QR Clip release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qr-clip-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate and package extension
+        id: package
+        shell: bash
+        run: |
+          node --check popup.js
+          node --check lib/qrcode.min.js
+          python3 - <<'PY'
+          import json, pathlib, re, zipfile, os
+          manifest = json.loads(pathlib.Path("manifest.json").read_text())
+          version = manifest["version"]
+          assert re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", version)
+          assert manifest["manifest_version"] == 3
+          assert manifest["action"]["default_popup"] == "popup.html"
+          files = [pathlib.Path(p) for p in ("manifest.json", "popup.html", "popup.css", "popup.js", "PRIVACY.md")]
+          files += sorted(p for directory in ("icons", "lib") for p in pathlib.Path(directory).rglob("*") if p.is_file())
+          assert all(pathlib.Path(p).is_file() for p in manifest["icons"].values())
+          name = f"QR-Clip-v{version}.zip"
+          with zipfile.ZipFile(name, "w", zipfile.ZIP_DEFLATED) as z:
+              for p in files:
+                  z.write(p, p.as_posix())
+          with zipfile.ZipFile(name) as z:
+              assert z.testzip() is None
+              assert "manifest.json" in z.namelist()
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"version={version}", file=out)
+              print(f"asset={name}", file=out)
+          PY
+      - name: Publish release if not already present
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.package.outputs.version }}
+          ASSET: ${{ steps.package.outputs.asset }}
+        shell: bash
+        run: |
+          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release v$VERSION already exists; leaving it unchanged."
+            exit 0
+          fi
+          gh release create "v$VERSION" "$ASSET" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "QR Clip v$VERSION — Type. Scan. Copy. Go." --notes "Initial release of QR Clip: offline text-to-QR generation, UTF-8 support, PNG export and clipboard copying. Download the ZIP, extract it, then use Load unpacked in Chrome or Edge developer mode. Browser-store availability is not implied."
