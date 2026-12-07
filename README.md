@@ -3,8 +3,8 @@
   <h1>QR Clip — Offline Text-to-QR Browser Extension</h1>
   <p><strong>Type. Scan. Copy. Go.</strong></p>
   <p>Move text from your computer to your phone — without accounts, cloud services, or an internet connection.</p>
-  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Browser%20Extension%20ZIP-2ea44f?style=for-the-badge" alt="Download QR Clip browser extension ZIP"></a></p>
-  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip"><strong>Download ZIP / دانلود</strong></a> · <a href="#english">English</a> · <a href="#persian">فارسی</a></p>
+  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/releases/download/v1.0.0/QR-Clip-v1.0.0.zip"><img src="https://img.shields.io/badge/Download-Browser%20Extension%20ZIP-2ea44f?style=for-the-badge" alt="Download QR Clip browser extension ZIP"></a></p>
+  <p><a href="https://github.com/mohammadrezasmz2/QR-Clip/releases/download/v1.0.0/QR-Clip-v1.0.0.zip"><strong>Download ZIP / دانلود</strong></a> · <a href="https://github.com/mohammadrezasmz2/QR-Clip/releases">Releases</a> · <a href="#english">English</a> · <a href="#persian">فارسی</a></p>
   <img src="https://img.shields.io/badge/version-1.0.0-ff4d2e" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/QR_generation-offline-green" alt="Offline QR generation">
@@ -33,7 +33,7 @@ Ever needed to send a link, a quick note, an address, or a code snippet from you
 
 ### Installation (developer mode)
 
-1. [Download the ZIP archive](https://github.com/mohammadrezasmz2/QR-Clip/archive/refs/heads/main.zip) (or use **Code → Download ZIP**) and extract it, or clone the repository.
+1. [Download the ZIP archive](https://github.com/mohammadrezasmz2/QR-Clip/releases/download/v1.0.0/QR-Clip-v1.0.0.zip) (or use **Code → Download ZIP**) and extract it, or clone the repository.
 2. In Chrome, open `chrome://extensions/`. For Microsoft Edge, use `edge://extensions/`.
 3. Enable **Developer mode** and select **Load unpacked**.
 4. Select the extracted folder containing `manifest.json`.
@@ -101,7 +101,7 @@ The bundled QR Code Generator identifies its license as MIT; its original copyri
 
 <h3>آموزش نصب</h3>
 <ol>
-<li>از منوی Code گزینه Download ZIP را انتخاب و فایل را استخراج کنید.</li>
+<li><a href="https://github.com/mohammadrezasmz2/QR-Clip/releases/download/v1.0.0/QR-Clip-v1.0.0.zip">فایل ZIP نسخه 1.0.0</a> را دانلود و استخراج کنید.</li>
 <li>در Chrome به نشانی <code>chrome://extensions/</code> یا در Edge به <code>edge://extensions/</code> بروید.</li>
 <li>Developer mode را فعال کنید.</li>
 <li>Load unpacked را بزنید و پوشه‌ای را انتخاب کنید که فایل <code>manifest.json</code> در آن است.</li>
