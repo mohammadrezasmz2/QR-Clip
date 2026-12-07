@@ -51,6 +51,8 @@ Use **Save QR image** to export the image, **Copy text** to copy the original te
 
 ### Privacy
 
+[Read the full privacy policy](PRIVACY.md).
+
 QR generation happens on your device. The extension's own code contains no network requests, analytics, account system, or persistent text storage. QR codes are **not encrypted**: anyone who can see or obtain the image may decode it. Avoid sharing sensitive text in visible QR codes. External README badges are separate from the extension runtime.
 
 ### Technology
@@ -111,6 +113,7 @@ The bundled QR Code Generator identifies its license as MIT; its original copyri
 <p>متن خود را وارد کنید، QR را با دوربین یا برنامه QRخوان گوشی اسکن کنید و از گزینه کپی یا بازکردن محتوای گوشی استفاده کنید. با Save QR image تصویر را ذخیره کنید و با Copy text متن اصلی را در کامپیوتر کپی کنید.</p>
 
 <h3>حریم خصوصی</h3>
+<p><a href="PRIVACY.md">سیاست کامل حریم خصوصی</a></p>
 <p>در کد افزونه هیچ درخواست شبکه، سیستم حساب کاربری، ابزار آمارگیری یا ذخیره دائمی متن وجود ندارد. QR Code رمزنگاری‌شده نیست؛ هر فردی که تصویر آن را ببیند ممکن است بتواند محتوا را بخواند. برای اطلاعات حساس احتیاط کنید.</p>
 
 <h3>فناوری‌ها</h3>
