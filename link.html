@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Clip — Two-way</title>
+  <link rel="stylesheet" href="link.css" />
+</head>
+<body>
+  <main>
+    <h1>QR Clip — Two-way transfer</h1>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-link" aria-selected="true">No webcam (internet)</button>
+      <button type="button" role="tab" id="tab-cam" aria-selected="false">With webcam (offline)</button>
+    </nav>
+
+    <section id="panel-link" class="card center">
+      <h2>Scan with your phone camera</h2>
+      <canvas id="pair-canvas" aria-label="Pairing QR code"></canvas>
+      <p id="link-status" class="status" role="status">Preparing…</p>
+      <p class="status">Text is end-to-end encrypted and relayed through ntfy.sh. Anyone who scans this code can read and send, so don't share it.</p>
+      <button type="button" id="renew" class="secondary">New code</button>
+    </section>
+
+    <section id="panel-cam" class="card center" hidden>
+      <h2>Receive: show the phone's QR to this webcam</h2>
+      <video id="video" playsinline muted hidden></video>
+      <button type="button" id="camera" class="primary">Start camera</button>
+      <p id="cam-status" class="status" role="status"></p>
+      <details>
+        <summary>How do I make a QR on my phone?</summary>
+        <p class="status">Scan this once to open the phone page (this first load needs internet), then type your text there.</p>
+        <canvas id="help-canvas" aria-label="QR code for the phone page"></canvas>
+      </details>
+    </section>
+
+    <section class="card center">
+      <h2>Send to phone</h2>
+      <textarea id="text" rows="4" maxlength="2000" dir="auto" placeholder="Type or paste text…"></textarea>
+      <button type="button" id="send" class="primary" disabled>Send</button>
+      <p id="send-status" class="status" role="status"></p>
+      <canvas id="out-canvas" aria-label="QR code with your text" hidden></canvas>
+      <div id="file-box" class="file-box">
+        <label class="file-pick secondary">Send file or photo<input type="file" id="file" multiple hidden /></label>
+        <p id="file-status" class="status" role="status">Up to 15 MB each. Received files go to Downloads.</p>
+      </div>
+      <p id="file-note" class="status" hidden>Files and photos up to 1 MB go as a repeating QR sequence. Bigger ones need the “No webcam (internet)” tab.</p>
+      <div id="anim-box" class="anim-box" hidden>
+        <label class="file-pick secondary">Send file or photo as QR codes<input type="file" id="anim-file" hidden /></label>
+        <div class="anim-controls">
+          <label>Speed <select id="anim-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select></label>
+          <label>Density <select id="anim-density"><option value="auto" selected>Auto</option><option value="low">Low (easiest)</option><option value="medium">Medium</option><option value="high">High (fastest)</option></select></label>
+        </div>
+        <canvas id="anim-canvas" class="anim-canvas" aria-label="QR code sequence" hidden></canvas>
+        <p id="anim-status" class="status" role="status">The codes repeat until you stop them, so missed parts come round again.</p>
+        <button type="button" id="anim-stop" class="secondary" hidden>Stop</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Received from phone</h2>
+      <ul id="received"></ul>
+      <p id="nothing" class="status">Nothing yet.</p>
+    </section>
+  </main>
+
+  <script src="lib/qrcode.min.js"></script>
+  <script src="lib/jsQR.js"></script>
+  <script src="lib/relay.js"></script>
+  <script src="lib/ui.js"></script>
+  <script src="lib/anim.js"></script>
+  <script src="link.js"></script>
+</body>
+</html>

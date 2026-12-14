@@ -1,6 +1,7 @@
 "use strict";
 
 // QR Clip — popup logic. Pure local, no network calls.
+// (The optional two-way page, link.js, is the only part that can use the network.)
 
 (function () {
   const textEl = document.getElementById("text");

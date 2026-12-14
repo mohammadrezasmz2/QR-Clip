@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://ntfy.sh; img-src 'self' blob:" />
+  <meta name="referrer" content="no-referrer" />
+  <title>QR Clip — Phone</title>
+  <link rel="stylesheet" href="phone.css" />
+</head>
+<body>
+  <main>
+    <h1>QR Clip</h1>
+    <p id="status" class="status" role="status"></p>
+
+    <section class="card center">
+      <h2 id="compose-title">Send to computer</h2>
+      <textarea id="text" rows="5" maxlength="2000" dir="auto" placeholder="Type or paste text…"></textarea>
+      <button type="button" id="send" class="primary" disabled>Send</button>
+      <p id="send-status" class="status" role="status"></p>
+      <canvas id="out-canvas" aria-label="QR code with your text" hidden></canvas>
+      <div id="file-box" class="file-box" hidden>
+        <label class="file-pick secondary">Send file or photo<input type="file" id="file" multiple hidden /></label>
+        <p id="file-status" class="status" role="status">Up to 15 MB each. Received files go to Downloads.</p>
+      </div>
+      <div id="anim-box" class="anim-box" hidden>
+        <label class="file-pick secondary">Send file or photo as QR codes<input type="file" id="anim-file" hidden /></label>
+        <div class="anim-controls">
+          <label>Speed <select id="anim-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select></label>
+          <label>Density <select id="anim-density"><option value="auto" selected>Auto</option><option value="low">Low (easiest)</option><option value="medium">Medium</option><option value="high">High (fastest)</option></select></label>
+        </div>
+        <canvas id="anim-canvas" class="anim-canvas" aria-label="QR code sequence" hidden></canvas>
+        <p id="anim-status" class="status" role="status">Up to 1 MB. The codes repeat until you stop them, so missed parts come round again.</p>
+        <button type="button" id="anim-stop" class="secondary" hidden>Stop</button>
+      </div>
+    </section>
+
+    <section class="card center" id="scan-card" hidden>
+      <h2>Receive from the computer's screen</h2>
+      <video id="scan-video" class="scan-video" playsinline muted hidden></video>
+      <button type="button" id="scan" class="primary">Scan codes</button>
+      <p id="scan-status" class="status" role="status">Reads text and files shown as a QR sequence.</p>
+    </section>
+
+    <section class="card" id="inbox">
+      <h2>Received from computer</h2>
+      <ul id="received"></ul>
+      <p id="nothing" class="status">Nothing yet.</p>
+    </section>
+  </main>
+
+  <script src="qrcode.min.js"></script>
+  <script src="relay.js"></script>
+  <script src="ui.js"></script>
+  <script src="jsQR.js"></script>
+  <script src="anim.js"></script>
+  <script src="phone.js"></script>
+</body>
+</html>
